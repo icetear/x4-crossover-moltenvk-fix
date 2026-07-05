@@ -1,0 +1,7 @@
+# macOS cruft
+.DS_Store
+
+# Downloaded / extracted artifacts (never commit the driver itself)
+*.tar
+*.dylib
+MoltenVK/
